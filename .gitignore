@@ -1,0 +1,11 @@
+# Configuracoes locais do Apache Hop
+hop-config/
+
+# Arquivos temporarios e logs
+*.log
+*.tmp
+*.bak
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
